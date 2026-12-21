@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Dataset archive
+*.zip
+
+# Raw and sensitive data
+data/raw/
+data/processed/orders_clean.csv
+data/processed/refunds_clean.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+# Local backups
+*_backup.py

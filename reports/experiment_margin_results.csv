@@ -1,0 +1,3 @@
+experiment_group,assigned_users,night_orders,orders_per_assigned_user,average_night_aov,average_delivery_fee,zero_delivery_fee_order_share,variable_contribution_total,shared_fixed_store_cost_share,fully_loaded_contribution,contribution_per_assigned_user,contribution_per_night_order,operational_contribution_after_active_store_cost
+control,20902,13589,0.6501291742416994,474.54272205460296,25.0,0.0,842317.9902,1025591.4666666667,-183273.47646666667,-8.768226794884063,-13.486899438271152,-112991.48461831274
+free_delivery,21098,15754,0.74670584889563,475.5359407134696,0.0,1.0,586968.5802,1035208.5333333333,-448239.95313333336,-21.24561347679085,-28.452453544073464,-518521.94498168724

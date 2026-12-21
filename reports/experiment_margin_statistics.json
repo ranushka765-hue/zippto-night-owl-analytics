@@ -1,0 +1,17 @@
+{
+    "control_assigned_users": 20902,
+    "free_delivery_assigned_users": 21098,
+    "control_variable_contribution_per_user": 40.2984398717826,
+    "free_variable_contribution_per_user": 27.821053189875816,
+    "observed_contribution_difference_per_user": -12.477386681906783,
+    "relative_lift_percent": -30.962455920393044,
+    "bootstrap_95_ci_lower": -14.169522457738926,
+    "bootstrap_95_ci_upper": -10.781245573568683,
+    "welch_p_value": 5.50278393640362e-48,
+    "bootstrap_resamples": 10000,
+    "fixed_store_cost_total": 2060800.0,
+    "fixed_store_cost_per_assigned_user": 49.06666666666667,
+    "control_fully_loaded_contribution_per_user": -8.768226794884072,
+    "free_fully_loaded_contribution_per_user": -21.245613476790854,
+    "fully_loaded_difference_per_user": -12.477386681906783
+}

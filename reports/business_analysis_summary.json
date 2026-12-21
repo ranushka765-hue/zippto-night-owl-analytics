@@ -1,0 +1,21 @@
+{
+    "Q1_delivered_orders": 316981,
+    "Q3_night_order_share_pct": 16.8904,
+    "Q4_night_aov": 475.08,
+    "Q4_day_aov": 575.3,
+    "Q5_night_on_time_pct": 80.3122,
+    "Q5_day_on_time_pct": 66.584,
+    "Q6_night_cm_per_order": -21.52,
+    "Q6_day_cm_per_order": 97.17,
+    "Q7_worst_city": "Hyderabad",
+    "Q7_worst_city_cm": -52.14,
+    "Q8_night_repeat_rate_pct": 85.7159,
+    "Q10_duplicate_rows_removed": 3702,
+    "Q11_utc_rows": 102224,
+    "Q12_free_orders_per_user": 0.746706,
+    "Q12_control_orders_per_user": 0.650129,
+    "Q12_lift_pct": 14.855,
+    "night_store_cost_total": 2060800.0,
+    "night_orders": 29343,
+    "day_orders": 144383
+}

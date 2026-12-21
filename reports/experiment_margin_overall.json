@@ -1,0 +1,15 @@
+{
+    "launch_date": "2026-09-28",
+    "last_order_date": "2026-11-22",
+    "night_orders": 29343,
+    "night_enabled_stores": 16,
+    "calendar_nights": 56,
+    "total_store_nights": 896,
+    "active_store_nights": 896,
+    "zero_order_store_nights": 0,
+    "active_store_fixed_cost": 2060800.0,
+    "idle_store_fixed_cost": 0.0,
+    "total_night_store_fixed_cost": 2060800.0,
+    "total_night_variable_contribution": 1429286.5704,
+    "total_night_contribution_after_all_store_costs": -631513.4295999999
+}

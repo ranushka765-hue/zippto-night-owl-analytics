@@ -1,0 +1,15 @@
+{
+    "free_night_orders_per_user":0.7467058489,
+    "control_night_orders_per_user":0.6501291742,
+    "night_order_frequency_lift_pct":14.8549978189,
+    "frequency_lift_ci_low":10.0559125596,
+    "frequency_lift_ci_high":19.7322080041,
+    "frequency_welch_p_value":0.0000000002,
+    "free_night_conversion_pct":21.5281069296,
+    "control_night_conversion_pct":21.1750071763,
+    "conversion_welch_p_value":0.3772780318,
+    "free_night_aov":473.8930051232,
+    "control_night_aov":474.3380261033,
+    "aov_welch_p_value":0.8844623442,
+    "baseline_welch_p_value":0.8256813903
+}

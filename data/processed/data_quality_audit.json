@@ -1,0 +1,18 @@
+{
+    "raw_order_rows": 340249,
+    "exact_duplicate_rows": 1133,
+    "duplicate_order_rows_removed": 3702,
+    "utc_timestamp_rows": 102224,
+    "unique_orders_after_deduplication": 336547,
+    "test_orders_excluded": 900,
+    "delivered_orders_after_cleaning": 316981,
+    "refund_rows": 10005,
+    "linked_refund_rows": 10005,
+    "unlinked_refund_rows": 0,
+    "cities_after_cleaning": [
+        "Bengaluru",
+        "Gurugram",
+        "Hyderabad",
+        "Mumbai"
+    ]
+}
